@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-12">
+    <section class="text-center mb-16">
+        <h1 class="text-4xl md:text-6xl font-bold text-primary-800 mb-6">
+            引领未来科技
+        </h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            我们致力于通过创新技术，为企业提供高效、安全、智能的解决方案。
+        </p>
+    </section>
+
+    <section class="grid md:grid-cols-3 gap-8">
+        {% for item in ['AI 平台', '云服务', '智能硬件'] %}
+        <div class="border border-gray-200 rounded-lg p-6 hover:shadow-lg transition">
+            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mb-4">
+                <span class="text-primary-600 font-bold">{{ loop.index }}</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">{{ item }}</h3>
+            <p class="text-gray-600">先进的技术架构，满足企业级需求。</p>
+        </div>
+        {% endfor %}
+    </section>
+</div>
+{% endblock %}
